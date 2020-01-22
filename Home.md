@@ -10,3 +10,5 @@ This wiki will be divided into two subsections and will contain the following:
 
 Command line interface | Website Interface
 ------------ | -------------
+- [x] this is a complete item | Content cell 2
+Content column 1 | Content column 2
