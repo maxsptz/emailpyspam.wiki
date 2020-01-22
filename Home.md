@@ -9,3 +9,4 @@ This wiki will be divided into two subsections and will contain the following:
 
 
 Command line interface | Website Interface
+------------ | -------------
