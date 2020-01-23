@@ -1,3 +1,3 @@
-# Quick Install (No details and explanations)
+## Quick Install (No details and explanations)
 
-# Normal Install (With details)
+## Normal Install (With details)
