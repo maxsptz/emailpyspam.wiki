@@ -1,4 +1,4 @@
-# Command Line Interface
+# Overview
 
 
 ## This Section of the wiki will serve as a hub to other subsections of the wiki as navigation might become difficult to do due to the high amount of websites.
