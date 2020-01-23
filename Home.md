@@ -10,18 +10,4 @@ This wiki will be divided into two subsections and will contain the following:
 
 [**Command line interface**](https://github.com/Curioo/emailpyspam/wiki/Command-Line-Interface)
 
- :arrow_right: Automatically switch to a new predefined email to surpass the email limit when sending emails
-
-:arrow_right: Send emails to multiple people at once
-
-:arrow_right: List menu with options to add, remove, and edit lists of recipients
-
-:arrow_right: Send a set amount of emails
-
-:arrow_right: Set a email sending interval
-
-:arrow_right: Automatically adjust window size to fit text smugly
-
-:arrow_right: Live Progress bar to show how many emails have been sent
-
-:arrow_right: Use a Predefined **body** & **text**
+This section of the wiki will mainly cover the features which the CLI has. The detailed and simple installation tutorial can be found [here](https://github.com/Curioo/emailpyspam/wiki/CLI-Installation)
