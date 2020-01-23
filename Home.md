@@ -8,7 +8,7 @@ This wiki will be divided into two subsections and will contain the following:
 
 
 
-#### **Command line interface**
+#### ![**Command line interface**](https://github.com/Curioo/emailpyspam/wiki/Command-Line-Interface)
 
  ![:arrow_right:](https://duckduckgo.com/?q=damn+bro&t=brave) Automatically switch to a new predefined email to surpass the email limit when sending emails
 
