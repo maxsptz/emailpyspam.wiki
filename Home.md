@@ -8,7 +8,7 @@ This wiki will be divided into two subsections and will contain the following:
 
 
 
-![**Command line interface](https://github.com/Curioo/emailpyspam/wiki/Command-Line-Interface)
+![**Command line interface**](https://github.com/Curioo/emailpyspam/wiki/Command-Line-Interface)
 
  :arrow_right: Automatically switch to a new predefined email to surpass the email limit when sending emails
 
