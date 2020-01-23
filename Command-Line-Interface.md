@@ -1,10 +1,10 @@
 # Overview
 
 
-## This Section of the wiki will serve as a hub to other subsections of the wiki as navigation might become difficult to do due to the high amount of websites.
+### This Section of the wiki will serve as a hub to other subsections of the wiki as navigation might become difficult to do due to the high amount of websites.
 
 
-### Features:
+#### Features:
 
 
 :arrow_right: Automatically switch to a new predefined email to surpass the email limit when sending emails
