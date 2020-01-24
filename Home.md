@@ -8,8 +8,8 @@ This wiki will be divided into two subsections and will contain the following:
 
 
 
-[**Command line interface**](https://github.com/Curioo/emailpyspam/wiki/Command-Line-Interface)
+#### **Command Line Interface**
 
-In the above link, you can find the list of features
+• A list of [features](https://github.com/Curioo/emailpyspam/wiki/Command-Line-Interface)
 
 • The detailed and simple installation [tutorial](https://github.com/Curioo/emailpyspam/wiki/CLI-Installation)
